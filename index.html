@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#120a2b">
+  <meta name="color-scheme" content="dark">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="Poäng och ställning för HERE 5-kamp på Liseberg">
+  <title>HERE 5-kamp</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/app.css?v=1">
+  <script type="module" src="js/app.js?v=1"></script>
+</head>
+<body>
+  <header id="top"></header>
+  <main id="view">
+    <div class="loading"><div class="spinner"></div><p>Laddar 5-kampen...</p></div>
+  </main>
+  <nav id="nav" aria-label="Meny"></nav>
+  <div id="sheet" class="sheet" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <noscript><p style="padding:24px;color:#fff">Appen behöver JavaScript.</p></noscript>
+</body>
+</html>
